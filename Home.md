@@ -6,7 +6,6 @@ Non Linear data structures
 [Level_traversal.txt](https://github.com/aryanKamat007/DSA-Codes/files/12141954/Level_traversal.txt)
 
 2. Depth first search 
- 
 [DFS.txt](https://github.com/aryanKamat007/DSA-Codes/files/12141955/DFS.txt)
 
 
